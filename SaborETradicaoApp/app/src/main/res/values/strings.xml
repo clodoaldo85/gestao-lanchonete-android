@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Sabor e Tradição</string>
+    <string name="hint_produto">Nome do Salgado/Bebida</string>
+    <string name="hint_quantidade">Quantidade vendida</string>
+    <string name="btn_registrar">CONCLUIR VENDA</string>
+    <string name="msg_sucesso">Venda registrada no sistema!</string>
+    <string name="msg_erro">Erro nos dados informados.</string>
+</resources>
